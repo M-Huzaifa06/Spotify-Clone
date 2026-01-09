@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Spotify-Web Player:Music for everyone</title>
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <header>
+      
+      <nav class="navbar">
+        <div class="nav-L">
+          <img src="assets/images/logo.svg" class="logo invert" alt="logo" />
+
+          <div class="icon home">
+            <img
+              src="assets/images/home.svg"
+              class="invert home-Icon"
+              alt="homeIcon"
+            />
+          </div>
+
+          <div class="search-box">
+            <img
+              src="assets/images/search.svg"
+              class="search-Logo invert"
+              alt="search-icon"
+            />
+            <input type="text" placeholder="What do you want to play?" />
+            <div class="divider"></div>
+            <img
+              src="assets/images/browser.svg"
+              class="invert browser"
+              alt="browser-logo"
+            />
+          </div>
+        </div>
+
+        <div class="nav-R">
+          <a href="#">Premium</a>
+          <a href="#">Support</a>
+          <a href="#">Download</a>
+
+          <div class="divider"></div>
+
+          <a href="#" class="install">
+            <img src="assets/images/install.svg" class="invert" alt="" />
+            Install App
+          </a>
+
+          <a href="#" class="signup">Sign up</a>
+          <button class="login-btn">Log in</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="left">
+          <img src="assets/images/close.svg" alt="" class="close-icon invert" />
+          <h2>
+            Your Library
+            <span class="plus">
+              <img
+                src="assets/images/plus.svg"
+                class="invert"
+                alt="plus-Sign"
+              />
+            </span>
+          </h2>
+
+          <div class="playlist-box">
+            <h3>Create your first playlist</h3>
+            <p>It's easy, we'll help you</p>
+            <button>Create playlist</button>
+            <div class="songlist">
+              <ul>
+                <!-- <li>
+                  <img
+                  class="invert"
+                  src="assets/images/music.svg"
+                  alt="song-pic"
+                  />
+                  <div class="info">
+                    <div>song Name</div>
+                    <div>Artist</div>
+                  </div>
+                  <div class="play_now">
+                    <span>Play Now</span>
+                    <img
+                    src="assets/images/Play-Now.svg"
+                    back-ground="black"
+                    class="invert"
+                    alt=""
+                    />
+                  </div>
+                </li> -->
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <a href="#">Legal</a>
+            <a href="#">Safety & Privacy Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookies</a>
+            <a href="#">About Ads</a>
+            <a href="#">Accessibility</a>
+          </div>
+
+          <p class="cookie-text">Cookies</p>
+
+          <span>
+            <button class="lang-btn">
+              <span class="lang">
+                <img
+                  src="assets/images/lang.svg"
+                  class="invert"
+                  alt="lang-icon"
+                />
+              </span>
+              English
+            </button>
+          </span>
+        </div>
+
+        <div class="right">
+          <div class="header">
+            <img
+              src="assets/images/hamburger.svg"
+              alt=""
+              class="hamburger invert"
+            />
+            <h2>Trending songs</h2>
+            <a href="#" class="show-all">Show all</a>
+          </div>
+
+          <div class="container">
+            <button class="scroll-btn left-btn">
+
+              <img src="assets/images/left.svg" alt="" class="arrow-icon invert">
+              
+            </button>
+            <div class="cards">
+              <!-- Card 1 -->
+              <!-- <div class="card">
+                <div class="play">
+                  <img src="assets/images/play.svg" class="imgP" alt="" />
+                </div>
+                <img
+                  src="https://i.scdn.co/image/ab67616d00001e029cd3c5b30459fd627feccb03"
+                  alt="Album image"
+                />
+                <h3>Meri Zindagi Hai Tu</h3>
+                <p>Asim Azhar,<br />Sabri Sisters</p>
+              </div> -->
+            
+            </div>
+
+            <button class="scroll-btn right-btn">
+
+              <img src="assets/images/right.svg" alt="" class="arrow-icon invert">
+              
+            </button>
+
+          </div>
+        </div>
+  
+      </section>
+    </main>
+
+    
+    <footer class="player">
+      <div class="player-controls">
+        <img src="assets/images/shuffle.svg" class="icon-btn invert" />
+        <img src="assets/images/prev.svg" class="prev-btn invert" />
+        <img src="assets/images/pause1.svg" class="play-btn invert" />
+        <img src="assets/images/next.svg" class="nxt-btn invert" />
+        <img src="assets/images/queue.svg" class="icon-btn invert" />
+      </div>
+
+      <div class="player-bar">
+        <div class="seekbar"></div>
+      </div>
+
+      <div class="side-controls">
+        <img src="assets/images/device.svg" class="icon-btn invert" />
+        <img src="assets/images/speaker.svg" class="vol invert" />
+        
+        <div class="range">
+          <input type="range" name="volume" id="" />
+        </div>
+      </div>
+    </footer>
+
+    <script src="Cscript.js"></script>
+    
+  </body>
+</html>
