@@ -540,6 +540,7 @@ button {
   .right-btn {
     display: none !important;
   }
+  
   main {
     margin-top: 70px;
   }
@@ -549,7 +550,7 @@ button {
     left: -100%;
     transition: all 0.3s;
     z-index: 1;
-    width: 233px;
+    width: 283px;
   }
 
   .close-icon {
@@ -575,6 +576,7 @@ button {
 
   .container {
     width: 95%;
+    overflow: auto;
   }
 
   .cards {
@@ -627,6 +629,10 @@ button {
   .search-box input {
     font-size: 13px;
   }
+
+  .search-box .browser {
+    display: none;
+}
 
   /* RIGHT NAVIGATION → hide unnecessary links */
   .nav-R {
