@@ -540,6 +540,9 @@ button {
   .right-btn {
     display: none !important;
   }
+  ::-webkit-scrollbar {
+  display: none;
+}
   
   main {
     margin-top: 70px;
